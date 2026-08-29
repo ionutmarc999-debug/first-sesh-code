@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1">
+  <title>Raf Garage</title>
+  <meta name="description" content="RAF Garage din Brașov oferă servicii complete de detailing auto interior și exterior, incluzând polish faruri, protecție ceramică, aplicare sealant și ceară. Redăm strălucirea și protejăm mașina ta împotriva factorilor de mediu, oferindu-i un aspect impecabil. Detailing interior pentru curățenie profundă, eliminare mirosuri și întreținerea suprafețelor delicate. Transformăm mașina ta la standarde premium!">
+  <link rel="shortcut icon" href="assets/images/raf-garage.png" type="image/x-icon">
+  <meta name="google-site-verification" content="EDhphUNZf3ugnrVzXEAq4Zj15U9w-Q8IaiEP9poQPcc">
+  <meta name="theme-color" content="#06070a">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Raf Garage - Detailing Auto Brașov">
+  <meta property="og:description" content="Detailing auto interior și exterior, polish faruri, protecție ceramică, sealant și ceară. Fundătura Hărmanului nr. 3, Brașov.">
+  <meta property="og:image" content="assets/images/detext2-2000x1125.jpg">
+  <meta property="og:locale" content="ro_RO">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap"></noscript>
+
+  <link rel="stylesheet" href="assets/FontAwesome/css/font-awesome.css">
+  <link rel="stylesheet" href="assets/cinematic/css/cinematic.css">
+
+  <link rel="preload" as="image" href="assets/images/wallpaperflare.com-wallpaper.jpg">
+
+  <style>
+    /* Grain plate, generated once so no image request is needed for it. */
+    :root {
+      --grain-img: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
+    }
+  </style>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./assets/vendor/three/three.module.js",
+      "three/addons/": "./assets/vendor/three/addons/"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDetailing",
+    "name": "Raf Garage",
+    "description": "Servicii profesionale de detailing auto interior și exterior în Brașov.",
+    "telephone": "+40733426658",
+    "email": "rafgarage7@gmail.com",
+    "url": "https://rafgarage.ro/",
+    "image": "assets/images/detext2-2000x1125.jpg",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Fundătura Hărmanului nr. 3",
+      "addressLocality": "Brașov",
+      "postalCode": "500240",
+      "addressCountry": "RO"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 45.669038, "longitude": 25.637857 },
+    "sameAs": [
+      "https://www.instagram.com/raf_garage_detailing/",
+      "https://www.facebook.com/share/zyN86H6UhN5oGULA/"
+    ]
+  }
+  </script>
+</head>
+
+<body class="cinematic is-locked">
+
+<!-- ============ boot ============ -->
+<div class="boot" id="boot">
+  <p class="boot__mark">Raf Garage</p>
+  <div class="boot__bar"><div class="boot__fill" id="bootFill"></div></div>
+</div>
+
+<!-- ============ the fixed cinematic stage ============
+     Carries the whole story: the existing hero video, the panther, the beam and the haze.
+     It never unmounts, so the page reads as one continuous shot. -->
+<div class="stage" id="stage" aria-hidden="true">
+  <div class="stage__plate-group" id="plateGroup">
+    <div class="stage__plate"></div>
+    <div class="stage__video" id="heroVideo"><div id="heroVideoFrame"></div></div>
+    <div class="stage__grade" id="heroGrade"></div>
+  </div>
+  <div class="stage__vig"></div>
+  <canvas class="stage__panther" id="pantherCanvas"></canvas>
+  <div class="stage__beam"></div>
+  <div class="stage__haze"></div>
+</div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ nav ============ -->
+<nav class="nav" id="nav">
+  <a class="nav__brand" href="index.html">
+    <img src="assets/images/raf-garage.png" alt="" width="30" height="30">
+    <span>Raf Garage</span>
+  </a>
+  <ul class="nav__links">
+    <li><a href="#services">Servicii</a></li>
+    <li><a href="#process">Proces</a></li>
+    <li><a href="#work">Lucrări</a></li>
+    <li><a href="#about">Despre</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav__cta"><a class="btn" href="contact.html">Programează-te</a></div>
+  <button class="nav__burger" id="burger" type="button" aria-label="Meniu" aria-expanded="false">
+    <i class="fa fa-bars" aria-hidden="true"></i>
+  </button>
+</nav>
+
+<main class="page">
+
+  <!-- ============ act 1 - the garage in the dark ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__pin">
+      <div class="hero__copy">
+        <p class="t-label hero__eyebrow">Detailing auto - Brașov</p>
+        <h1 class="t-display hero__title">
+          <span class="ln"><span>Lumina</span></span>
+          <span class="ln"><span>arată <em class="beam-text">totul.</em></span></span>
+        </h1>
+        <p class="hero__sub">Servicii profesionale de detailing auto interior și exterior. Din pasiune pentru mașini.</p>
+        <div class="hero__btns">
+          <a class="btn" href="contact.html" data-magnetic>Programează-te</a>
+          <a class="btn btn--ghost" href="tel:+40733426658">
+            <i class="fa fa-phone" aria-hidden="true"></i> 0733 426 658
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__beats">
+        <span class="beat is-on"><span class="beat__bar"></span>Întuneric</span>
+        <span class="beat"><span class="beat__bar"></span>Faruri</span>
+        <span class="beat"><span class="beat__bar"></span>Pantera</span>
+        <span class="beat"><span class="beat__bar"></span>Detailing</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ act 2 - services ============
+       The six real services, one screen each, handed over by a walking panther. -->
+  <section class="act svc" id="services" style="padding:0">
+    <div class="svc__pin">
+      <div class="svc__head">
+        <h2 class="t-h3">Servicii</h2>
+        <span class="svc__count t-num" id="svcCount">01 / 06</span>
+      </div>
+      <div class="svc__slides">
+
+        <article class="svc__slide">
+          <div class="svc__media"><img src="assets/images/porche3.jpeg" alt="Detailing exterior finalizat pe un Porsche" loading="lazy" decoding="async"></div>
+          <div class="svc__body">
+            <p class="svc__idx t-num">01</p>
+            <h3 class="t-h2 svc__name">Detailing<br>Exterior</h3>
+            <p class="svc__price t-num">de la 1200 lei <small>/ clasă mică</small></p>
+            <p class="t-body svc__desc">Spălare, degresare, decontaminare chimică și mecanică, polish în 1 până la 3 pași, apoi sealant ceramic și protecție împotriva zgârieturilor și a pietrelor.</p>
+            <a class="svc__link" href="detailingexterior.html">Vezi detaliile <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="svc__slide">
+          <div class="svc__media"><img src="assets/images/detailingint.jpg" alt="Habitaclu curățat în profunzime" loading="lazy" decoding="async"></div>
+          <div class="svc__body">
+            <p class="svc__idx t-num">02</p>
+            <h3 class="t-h2 svc__name">Detailing<br>Interior</h3>
+            <p class="svc__price t-num">de la 600 lei <small>/ clasă mică</small></p>
+            <p class="t-body svc__desc">Curățare și restaurare în profunzime a fiecărei suprafețe din habitaclu. Eliminăm murdăria, petele și mirosurile, apoi tratăm materialele ca să reziste în timp.</p>
+            <a class="svc__link" href="detailinginterior.html">Vezi detaliile <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="svc__slide">
+          <div class="svc__media"><img src="assets/images/some-before-after-pics-from-the-last-few-weeks-v0-yjk8mk4rwsu91-1.webp" alt="Compartiment motor înainte și după detailing" loading="lazy" decoding="async"></div>
+          <div class="svc__body">
+            <p class="svc__idx t-num">03</p>
+            <h3 class="t-h2 svc__name">Detailing<br>Motor</h3>
+            <p class="svc__price t-num">300 lei</p>
+            <p class="t-body svc__desc">Curățarea și degresarea fiecărei componente din compartimentul motor, urmate de lubrifianți speciali care previn coroziunea.</p>
+            <a class="svc__link" href="detailingmotor.html">Vezi detaliile <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="svc__slide">
+          <div class="svc__media"><img src="assets/images/porche-detailing.jpg" alt="Far restaurat prin polish" loading="lazy" decoding="async"></div>
+          <div class="svc__body">
+            <p class="svc__idx t-num">04</p>
+            <h3 class="t-h2 svc__name">Polish<br>Faruri</h3>
+            <p class="svc__price t-num">de la 270 lei <small>/ cu folie 390 lei</small></p>
+            <p class="t-body svc__desc">Șlefuire graduală, polish și folie de protecție. Farurile redevin clare, iar lumina revine la intensitatea din prima zi.</p>
+            <a class="svc__link" href="polishfaruri.html">Vezi detaliile <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="svc__slide">
+          <div class="svc__media"><img src="assets/images/bmw-jante-1100x880.jpg" alt="Jantă BMW după detailing" loading="lazy" decoding="async"></div>
+          <div class="svc__body">
+            <p class="svc__idx t-num">05</p>
+            <h3 class="t-h2 svc__name">Detailing<br>Jante</h3>
+            <p class="svc__price t-num">180 lei</p>
+            <p class="t-body svc__desc">Degresarea și decontaminarea completă a jantei, apoi protecție și luciu care rezistă la praful de frână și la drum.</p>
+            <a class="svc__link" href="detailingjante.html">Vezi detaliile <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+        <article class="svc__slide">
+          <div class="svc__media"><img src="assets/images/ceramic-1100x825.jpg" alt="Vopsea protejată cu ceramică" loading="lazy" decoding="async"></div>
+          <div class="svc__body">
+            <p class="svc__idx t-num">06</p>
+            <h3 class="t-h2 svc__name">Ceramică,<br>Sealant, Ceară</h3>
+            <p class="svc__price t-num">Cere ofertă</p>
+            <p class="t-body svc__desc">Un strat hidrofob, rezistent la zgârieturi fine și la factorii de mediu. Ceramica ține între 2 și 5 ani, sealant-ul între 6 și 12 luni.</p>
+            <a class="svc__link" href="ceramicaauto.html">Vezi detaliile <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ act 3 - the process ============ -->
+  <section class="act act--veil" id="process">
+    <div class="wrap">
+      <h2 class="t-h2 rv-line"><span>Cum lucrăm</span></h2>
+      <div class="proc__grid">
+        <div class="step">
+          <span class="step__n t-num">01</span>
+          <h3 class="t-h3 step__t">Spălare și degresare</h3>
+          <p class="step__d">Mașina intră curată în proces. Fără acest pas, orice corecție ulterioară lucrează peste murdărie.</p>
+        </div>
+        <div class="step">
+          <span class="step__n t-num">02</span>
+          <h3 class="t-h3 step__t">Decontaminare</h3>
+          <p class="step__d">Chimică și mecanică. Scoatem din vopsea particulele pe care spălarea nu le poate atinge.</p>
+        </div>
+        <div class="step">
+          <span class="step__n t-num">03</span>
+          <h3 class="t-h3 step__t">Corecție prin polish</h3>
+          <p class="step__d">Între 1 și 3 pași, în funcție de starea vopselei. Aici dispar zgârieturile fine și hologramele.</p>
+        </div>
+        <div class="step">
+          <span class="step__n t-num">04</span>
+          <h3 class="t-h3 step__t">Interior</h3>
+          <p class="step__d">Curățare în profunzime și tratarea suprafețelor delicate, ca materialele să nu se degradeze.</p>
+        </div>
+        <div class="step">
+          <span class="step__n t-num">05</span>
+          <h3 class="t-h3 step__t">Protecție</h3>
+          <p class="step__d">Ceramică, sealant sau ceară, în funcție de cât timp vrei să țină și de cum folosești mașina.</p>
+        </div>
+        <div class="step">
+          <span class="step__n t-num">06</span>
+          <h3 class="t-h3 step__t">Verificare finală</h3>
+          <p class="step__d">Controlăm rezultatul sub lumină dedicată, panou cu panou, înainte să îți predăm cheile.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ act 4 - the proof ============ -->
+  <section class="act act--veil ba" id="results">
+    <div class="wrap">
+      <h2 class="t-h2 rv-line"><span>Înainte și după</span></h2>
+      <p class="t-body rv" style="margin-top:1.2rem">Trage de linie ca să vezi diferența pe aceeași mașină, în aceeași lumină.</p>
+
+      <div class="ba__stage" id="baStage" tabindex="0" role="slider"
+           aria-label="Comparație înainte și după" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+        <div class="ba__layer ba__layer--before">
+          <img id="baBefore" src="assets/images/before-h.jpeg" alt="Far înainte de polish" loading="lazy" decoding="async">
+        </div>
+        <div class="ba__layer ba__layer--after">
+          <img id="baAfter" src="assets/images/after-h.jpeg" alt="Far după polish" loading="lazy" decoding="async">
+        </div>
+        <div class="ba__handle"><span class="ba__knob"><i class="fa fa-arrows-h" aria-hidden="true"></i></span></div>
+        <span class="ba__tag ba__tag--l">Înainte</span>
+        <span class="ba__tag ba__tag--r">După</span>
+      </div>
+
+      <div class="ba__pick">
+        <button type="button" aria-pressed="true"
+                data-before="assets/images/before-h.jpeg" data-after="assets/images/after-h.jpeg">Polish faruri</button>
+        <button type="button" aria-pressed="false"
+                data-before="assets/images/ceramicbefore-1.jpeg" data-after="assets/images/ceramicafter-1.jpeg">Protecție ceramică</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ act 5 - the work ============ -->
+  <section class="gal" id="work">
+    <div class="gal__pin">
+      <div class="gal__track" id="galTrack">
+        <div class="gal__lead">
+          <h2 class="t-h2">Lucrări</h2>
+          <p class="t-body" style="margin-top:1rem">Mașini reale, ieșite din atelierul nostru din Fundătura Hărmanului.</p>
+        </div>
+        <figure class="gal__item"><img src="assets/images/ceramicafter-2-1024x576.jpg" alt="Caroserie după protecție ceramică" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/bmw-1024x576.jpg" alt="BMW după detailing exterior" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/porche2.jpg" alt="Porsche detaliat complet" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/detext2.jpeg" alt="Detailing exterior în atelier" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/bmw6.jpg" alt="BMW pregătit pentru protecție" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/automotive-ceramic-coating-rim-after.jpg" alt="Jantă protejată ceramic" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/skoda.jpg" alt="Skoda după detailing complet" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/detailingint.jpg" alt="Interior curățat în profunzime" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/1f6ffee1-a2a9-4e6d-bee7-bb704fe93978-1024x576.jpg" alt="Vopsea corectată prin polish" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/raf-detailing.jpg" alt="Lucrare de detailing Raf Garage" loading="lazy" decoding="async"></figure>
+        <figure class="gal__item"><img src="assets/images/detailing2.jpg" alt="Finisaj final după detailing" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ act 6 - who does it ============ -->
+  <section class="act act--veil" id="about">
+    <div class="wrap about__grid">
+      <div class="about__body">
+        <h2 class="t-h2 rv-line" style="margin-bottom:1.6rem"><span>Despre noi</span></h2>
+        <p class="rv">Raf Garage îți oferă servicii de detailing auto de expertiză, la cele mai profesionale standarde. Ne recomandă atât experiența, cât și pasiunea noastră pentru mașini.</p>
+        <p class="rv">Ducem detailingul și îngrijirea auto la un nou nivel, folosind cele mai fine mașini de rafinare și cele mai calitative produse. Principiul nostru de bază este să îi tratăm pe ceilalți așa cum ne dorim să fim tratați și să avem grijă de vehiculul tău ca și cum ar fi al nostru.</p>
+        <p class="rv">Mașina ta este o investiție. Ceva ce prețuiești și de care ești mândru. Trebuie protejată de profesioniști și detaliată de perfecționiști, iar pentru asta te poți baza pe noi.</p>
+        <p class="rv">Lucrăm doar cu cele mai profesionale și testate produse de pe piață. Ne mândrim să fim parteneri Nanolex și Meguiar's.</p>
+        <div class="partners rv">
+          <img src="assets/images/logo-meguiars.png" alt="Meguiar's" loading="lazy" decoding="async">
+        </div>
+      </div>
+      <figure class="about__figure rv" style="margin:0">
+        <img src="assets/images/det-ext1-2000x1125.jpg" alt="Atelierul Raf Garage în timpul unei lucrări de detailing" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ act 7 - questions ============ -->
+  <section class="act act--veil" id="faq">
+    <div class="wrap">
+      <h2 class="t-h2 rv-line"><span>Întrebări frecvente</span></h2>
+      <div class="faq">
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">Care este diferența dintre detailing și o spălare auto obișnuită?<span class="faq__sign"></span></button>
+          <div class="faq__a"><div><p>Spre deosebire de o spălare auto obișnuită, detailingul implică un nivel mult mai ridicat de atenție la detalii și folosirea unor produse și echipamente profesionale. Se concentrează pe curățare în profunzime, corectarea defectelor și protejarea suprafețelor pentru un aspect de lungă durată.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">Detailingul ajută la protejarea împotriva ruginii?<span class="faq__sign"></span></button>
+          <div class="faq__a"><div><p>Serviciile noastre pot ajuta la prevenirea ruginii prin curățarea și aplicarea unor protecții speciale pe vopseaua și suprafețele metalice ale mașinii. Protecția ceramică sau ceara creează un strat care previne acumularea de murdărie și umiditate.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">Cât de des ar trebui să fac detailing la mașina mea?<span class="faq__sign"></span></button>
+          <div class="faq__a"><div><p>Recomandăm detailingul complet o dată la 4 sau 6 luni, în funcție de condițiile de utilizare ale mașinii și de modul în care aceasta este întreținută zilnic. Totuși, tratamentele de protecție și întreținere pot fi realizate mai frecvent, în funcție de necesități.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">Cât durează un proces complet de detailing auto?<span class="faq__sign"></span></button>
+          <div class="faq__a"><div><p>Durata variază în funcție de starea mașinii și de tipul de pachet ales, dar de obicei poate dura între câteva ore și 1 sau 2 zile. Tratamentele speciale, cum ar fi aplicarea protecției ceramice, pot adăuga timp suplimentar.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">Cât timp durează protecția ceramică pe mașina mea?<span class="faq__sign"></span></button>
+          <div class="faq__a"><div><p>Durata protecției ceramice poate varia în funcție de produsul folosit, dar în general aceasta poate dura între 2 și 5 ani, cu condiția să fie întreținută corespunzător prin spălări regulate și folosirea produselor de curățare compatibile.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false">Este polish-ul necesar înainte de aplicarea protecției ceramice?<span class="faq__sign"></span></button>
+          <div class="faq__a"><div><p>Da, pentru a obține cele mai bune rezultate este recomandat să faci un polish înainte de aplicarea protecției ceramice. Acest lucru asigură că vopseaua este curată, netedă și fără defecte, astfel încât protecția ceramică să adere corect și să ofere o protecție maximă.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ act 8 - the close ============ -->
+  <section class="end" id="contact">
+    <div class="end__pin">
+      <div class="wrap">
+        <p class="t-label rv" style="margin-bottom:1.4rem">Programări</p>
+        <h2 class="t-display end__copy rv-line"><span>Adu-o pe întuneric.</span></h2>
+        <p class="t-body rv" style="margin-top:1.4rem;max-width:44ch">Pleacă în lumină. Sună-ne sau completează formularul și revenim cu un telefon de confirmare.</p>
+
+        <div class="end__lines rv">
+          <a href="tel:+40733426658"><i class="fa fa-phone" aria-hidden="true"></i> 0733 426 658</a>
+          <a href="mailto:rafgarage7@gmail.com"><i class="fa fa-envelope" aria-hidden="true"></i> rafgarage7@gmail.com</a>
+          <span><i class="fa fa-map-marker" aria-hidden="true"></i> Fundătura Hărmanului nr. 3, Brașov</span>
+        </div>
+
+        <div class="hero__btns rv">
+          <a class="btn" href="contact.html" data-magnetic>Programează-te</a>
+        </div>
+
+        <div class="end__map rv">
+          <iframe title="Harta către Raf Garage, Fundătura Hărmanului nr. 3, Brașov" loading="lazy"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2788.0927697629118!2d25.637856976830477!3d45.66903791974748!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b35c057c7cb357%3A0xda3b49c21641dbf2!2sFund%C4%83tura%20H%C4%83rmanului%203%2C%20Bra%C8%99ov%20500240!5e0!3m2!1sen!2sro!4v1729350641239!5m2!1sen!2sro"
+                  allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <ul class="foot__links">
+      <li><a href="index.html">Acasă</a></li>
+      <li><a href="contact.html">Contact și programări</a></li>
+      <li><a href="Cookies.html">Politica Cookies</a></li>
+      <li><a href="confidentialitate.html">Politica de confidențialitate</a></li>
+    </ul>
+    <div class="foot__social">
+      <a href="https://www.instagram.com/raf_garage_detailing/profilecard/?igsh=Ym5ndmgzbjJzMmQx" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a>
+      <a href="https://www.facebook.com/share/zyN86H6UhN5oGULA/?mibextid=LQQJ4d" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a>
+      <a href="mailto:rafgarage7@gmail.com" aria-label="Email"><i class="fa fa-envelope" aria-hidden="true"></i></a>
+    </div>
+    <p class="foot__legal">© Copyright Raf Garage. Toate drepturile rezervate.</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/40733426658" target="_blank" rel="noopener" aria-label="Scrie-ne pe WhatsApp">
+  <i class="fa fa-whatsapp" aria-hidden="true"></i>
+</a>
+
+<script src="assets/vendor/gsap/gsap.min.js"></script>
+<script src="assets/vendor/gsap/ScrollTrigger.min.js"></script>
+<script type="module" src="assets/cinematic/js/story.js"></script>
+
+</body>
+</html>
