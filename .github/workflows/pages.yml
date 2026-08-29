@@ -1,0 +1,46 @@
+name: Deploy site
+
+# Publishes the static site to GitHub Pages. The feature branch is included so the
+# site can be reviewed before the pull request is merged; once it lands in main,
+# that entry can be dropped.
+on:
+  push:
+    branches:
+      - main
+      - claude/panther-automotive-cinematic-1cl29g
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Never let two deploys race; queue them instead of cancelling a live publish.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Drop files that are not part of the served site
+        # project.mobirise is the old site builder's project file. Nothing links to
+        # it and it is large, so it is left in the repo but kept out of the deploy.
+        run: rm -f project.mobirise
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deploy
+        uses: actions/deploy-pages@v4
